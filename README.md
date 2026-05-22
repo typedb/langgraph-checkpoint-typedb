@@ -67,7 +67,7 @@ await graph.ainvoke({"input": "hi"}, config={"configurable": {"thread_id": "u-1"
 `AsyncTypeDBSaver` offloads each operation to a thread via `asyncio.to_thread`. The
 underlying TypeDB Python driver is synchronous-only.
 
-## Limitations (v0.1)
+## Limitations
 
 | Feature | Status |
 | --- | --- |
@@ -77,8 +77,6 @@ underlying TypeDB Python driver is synchronous-only.
 | `list(filter=...)` operators | Top-level exact match only |
 | Server-side `limit` pushdown | Applied client-side |
 | Atomic batching across put + put_writes | Each op runs in its own transaction |
-
-See `DESIGN.md` for the full design and roadmap.
 
 ## License
 
