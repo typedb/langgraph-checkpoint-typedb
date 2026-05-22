@@ -1,6 +1,6 @@
 [project]
 name = "langgraph-checkpoint-typedb"
-version = "0.1.0"
+version = "0.0.1"
 description = "LangGraph BaseCheckpointSaver implementation backed by TypeDB 3.x"
 authors = [
     {name = "Ganeshwara Hananda", email = "ganesh@typedb.com"}
